@@ -42,7 +42,8 @@ public class FillArrayUsingArraysFill {
 ```
 ## Output:
 
-![Uploading image.png…]()
+<img width="822" height="250" alt="image" src="https://github.com/user-attachments/assets/94b029c7-5a16-43c8-beee-59f8c6794506" />
+
 
 
 ## Result:
